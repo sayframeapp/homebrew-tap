@@ -1,6 +1,6 @@
 cask "sayframe" do
-  version "1.2.5"
-  sha256 "5f6de05c8b7d7b97b17cf78153c101982126a79997cb35de623c1defe1cc2a30"
+  version "1.2.6"
+  sha256 "75eb1e8d7c98b12155bcef9c390898e94006151a6cb1e57750f9851ac0b98916"
 
   url "https://dl.sayframe.app/Sayframe-#{version}.dmg"
   name "Sayframe"
